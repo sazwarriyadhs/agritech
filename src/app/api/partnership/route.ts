@@ -110,9 +110,9 @@ export async function POST(request: NextRequest) {
   const ipHash = createHmac("sha256", rateSecret).update(ip).digest("hex");
 
   try {
-    const rateResponse = await fetch(\`\${supabaseUrl}/rest/v1/rpc/check_partnership_rate_limit\`, {
+    const rateResponse = await fetch(`${supabaseUrl}/rest/v1/rpc/check_partnership_rate_limit`, {
       method: "POST",
-      headers: { apikey: serviceKey, Authorization: \`Bearer \${serviceKey}\`, "Content-Type": "application/json" },
+      headers: { apikey: serviceKey, Authorization: `Bearer ${serviceKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({ p_ip_hash: ipHash }),
       cache: "no-store",
     });
@@ -120,11 +120,11 @@ export async function POST(request: NextRequest) {
     const rate = await rateResponse.json();
     if (rate !== true) return jsonError("Too many submissions. Please try again later.", 429);
 
-    const insertResponse = await fetch(\`\${supabaseUrl}/rest/v1/partnership_inquiries\`, {
+    const insertResponse = await fetch(`${supabaseUrl}/rest/v1/partnership_inquiries`, {
       method: "POST",
       headers: {
         apikey: serviceKey,
-        Authorization: \`Bearer \${serviceKey}\`,
+        Authorization: `Bearer ${serviceKey}`,
         "Content-Type": "application/json",
         Prefer: "return=representation",
       },
@@ -146,18 +146,18 @@ export async function POST(request: NextRequest) {
     if (resendKey && from) {
       const rows = Object.entries(inquiry)
         .filter(([key]) => key !== "consent" && key !== "source")
-        .map(([key, value]) => \`<tr><th align="left" style="padding:8px;border-bottom:1px solid #e5e7eb">\${escapeHtml(key.replaceAll("_", " "))}</th><td style="padding:8px;border-bottom:1px solid #e5e7eb">\${escapeHtml(String(value || "—"))}</td></tr>\`)
+        .map(([key, value]) => `<tr><th align="left" style="padding:8px;border-bottom:1px solid #e5e7eb">${escapeHtml(key.replaceAll("_", " "))}</th><td style="padding:8px;border-bottom:1px solid #e5e7eb">${escapeHtml(String(value || "—"))}</td></tr>`)
         .join("");
       try {
         const mailResponse = await fetch("https://api.resend.com/emails", {
           method: "POST",
-          headers: { Authorization: \`Bearer \${resendKey}\`, "Content-Type": "application/json" },
+          headers: { Authorization: `Bearer ${resendKey}`, "Content-Type": "application/json" },
           body: JSON.stringify({
             from,
             to: [notifyTo],
             reply_to: inquiry.email,
-            subject: \`New NUSA DHIPA partnership inquiry — \${inquiry.organization}\`,
-            html: \`<div style="font-family:Arial,sans-serif;color:#17351f"><h2>New Partnership Inquiry</h2><p>Received from agritech.nusadhipa.shop. Record: \${escapeHtml(String(recordId || "saved"))}</p><table style="border-collapse:collapse;width:100%">\${rows}</table><p>Review and follow up with the contact directly.</p></div>\`,
+            subject: `New NUSA DHIPA partnership inquiry — ${inquiry.organization}`,
+            html: `<div style="font-family:Arial,sans-serif;color:#17351f"><h2>New Partnership Inquiry</h2><p>Received from agritech.nusadhipa.shop. Record: ${escapeHtml(String(recordId || "saved"))}</p><table style="border-collapse:collapse;width:100%">${rows}</table><p>Review and follow up with the contact directly.</p></div>`,
           }),
           cache: "no-store",
         });
