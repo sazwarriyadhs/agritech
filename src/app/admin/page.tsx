@@ -22,8 +22,8 @@ async function getInquiries(): Promise<Inquiry[]> {
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) throw new Error("Supabase server configuration is missing.");
   const response = await fetch(
-    \`\${url}/rest/v1/partnership_inquiries?select=*&order=created_at.desc&limit=100\`,
-    { headers: { apikey: key, Authorization: \`Bearer \${key}\` }, cache: "no-store" },
+    `${url}/rest/v1/partnership_inquiries?select=*&order=created_at.desc&limit=100`,
+    { headers: { apikey: key, Authorization: `Bearer ${key}` }, cache: "no-store" },
   );
   if (!response.ok) throw new Error("Could not load partnership inquiries.");
   return response.json() as Promise<Inquiry[]>;
@@ -56,11 +56,11 @@ export default async function PartnershipAdminPage() {
             <tbody>{inquiries.map((item) => (
               <tr key={item.id}>
                 <td>{new Date(item.created_at).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Jakarta" })}</td>
-                <td><strong>{item.full_name}</strong><br />{item.job_title}<br /><a href={\`mailto:\${item.email}\`}>{item.email}</a><br /><a href={\`tel:\${item.phone}\`}>{item.phone}</a><br />{item.city}, {item.country}</td>
+                <td><strong>{item.full_name}</strong><br />{item.job_title}<br /><a href={`mailto:${item.email}`}>{item.email}</a><br /><a href={`tel:${item.phone}`}>{item.phone}</a><br />{item.city}, {item.country}</td>
                 <td>{item.organization}</td>
                 <td><strong>{item.collaboration_type.replaceAll("_", " ")}</strong><br />{item.sector.replaceAll("_", " ")}<br />{item.project_name}</td>
                 <td className="admin-message">{item.message}<br /><small>Budget: {item.budget_range || "—"} · Timeline: {item.timeline} · Contact: {item.contact_preference}</small></td>
-                <td><span className={\`admin-status status-\${item.status}\`}>{item.status}</span></td>
+                <td><span className={`admin-status status-${item.status}`}>{item.status}</span></td>
               </tr>
             ))}</tbody>
           </table>
