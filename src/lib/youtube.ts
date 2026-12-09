@@ -55,7 +55,7 @@ export async function getLatestYouTubeVideos(): Promise<{
       contentDetails?: { relatedPlaylists?: { uploads?: string } };
       snippet?: { title?: string };
     }>
-  >(`channels? ${channelQuery.toString()}`.replace("? ", "?"));
+  >(`channels?${channelQuery.toString()}`);
 
   const uploadsPlaylistId =
     channelData.items?.[0]?.contentDetails?.relatedPlaylists?.uploads;
@@ -102,7 +102,11 @@ export async function getLatestYouTubeVideos(): Promise<{
     }>
   >(`videos?${videosQuery.toString()}`);
 
-  const videos = (videosData.items || []).map((video) => ({
+  const videoById = new Map((videosData.items || []).map((video) => [video.id, video]));
+  const videos = videoIds.flatMap((id) => {
+    const video = videoById.get(id);
+    if (!video) return [];
+    return [{
     id: video.id,
     title: video.snippet?.title || "Video NUSA DHIPA",
     description: video.snippet?.description || "",
@@ -115,7 +119,8 @@ export async function getLatestYouTubeVideos(): Promise<{
     channelTitle: video.snippet?.channelTitle || "NUSA DHIPA",
     viewCount: video.statistics?.viewCount,
     duration: video.contentDetails?.duration,
-  }));
+    }];
+  });
 
   return { configured: true, channelId, videos };
 }
