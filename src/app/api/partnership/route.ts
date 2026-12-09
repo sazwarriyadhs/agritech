@@ -51,7 +51,11 @@ export async function POST(request: NextRequest) {
   if (raw.length > 12000) return jsonError("Request too large.", 413);
   let body: Record<string, unknown>;
   try {
-    body = JSON.parse(raw) as Record<string, unknown>;
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+      return jsonError("Invalid request body.", 400);
+    }
+    body = parsed as Record<string, unknown>;
   } catch {
     return jsonError("Invalid request body.", 400);
   }
