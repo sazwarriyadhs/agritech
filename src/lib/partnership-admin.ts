@@ -15,7 +15,7 @@ export function createAdminSession() {
 export function verifyAdminSession(value?: string) {
   if (!value) return false;
   const [expires, supplied] = value.split(".");
-  if (!expires || !supplied || !/^\\d+$/.test(expires)) return false;
+  if (!expires || !supplied || !/^\d+$/.test(expires)) return false;
   if (Number(expires) < Math.floor(Date.now() / 1000)) return false;
   try {
     const expected = signature(expires);
