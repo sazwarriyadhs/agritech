@@ -4,6 +4,7 @@
 import { useLanguage } from "@/i18n/use-language";
 import { isRtl } from "@/i18n/config";
 import { LanguageSwitcher } from "@/components/language-switcher";
+import { PartnershipForm } from "@/components/partnership-form";
 import Image from "next/image";
 
 import {
@@ -20,8 +21,6 @@ import {
   Network,
   ScanLine,
   BarChart3,
-  Mail,
-  MapPin,
   TrendingUp,
   Smartphone,
   ShieldCheck,
@@ -608,38 +607,23 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CONTACT */}
+      {/* PARTNERSHIP & CONTACT */}
       <section id="contact" className="contact-section">
-        <div className="container contact-grid">
-          <div>
+        <div className="container contact-grid partnership-layout">
+          <div className="partnership-intro">
             <div className="section-label">{t("contactLabel")}</div>
-
             <h2>
               {t("contactTitle")}{" "}
               <span>{t("contactAccent")}</span>
             </h2>
-
             <p>{t("contactDesc")}</p>
-          </div>
-
-          <div className="contact-panel">
-            <div>
-              <Mail size={20} />
-              <span>PT DIGI MEDIA KOMUNIKA</span>
-            </div>
-
-            <div>
-              <MapPin size={20} />
+            <div className="partnership-contact-card">
+              <strong>PT DIGI MEDIA KOMUNIKA</strong>
+              <a href="mailto:info@nusadhipa.shop">info@nusadhipa.shop</a>
               <span>{t("country")}</span>
             </div>
-
-            <a
-              href="mailto:info@nusadhipa.shop"
-              className="button-primary"
-            >
-              {t("contactTeam")} <ArrowUpRight size={17} />
-            </a>
           </div>
+          <PartnershipForm locale={locale} />
         </div>
       </section>
 
