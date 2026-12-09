@@ -10,7 +10,7 @@ function signature(expires: string) {
 }
 export function createAdminSession() {
   const expires = String(Math.floor(Date.now() / 1000) + SESSION_SECONDS);
-  return { value: \`\${expires}.\${signature(expires)}\`, maxAge: SESSION_SECONDS };
+  return { value: `${expires}.${signature(expires)}`, maxAge: SESSION_SECONDS };
 }
 export function verifyAdminSession(value?: string) {
   if (!value) return false;
