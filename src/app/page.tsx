@@ -183,6 +183,7 @@ export default function HomePage() {
             <a href="#platforms">{messages.nav[2]}</a>
             <a href="#portfolio">{messages.nav[3]}</a>
             <a href="#research">{messages.nav[4]}</a>
+            <a href="/media">{messages.navMedia}</a>
             <a href="#about">{messages.nav[5]}</a>
           </nav>
 
