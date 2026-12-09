@@ -144,20 +144,24 @@ export async function POST(request: NextRequest) {
         .filter(([key]) => key !== "consent" && key !== "source")
         .map(([key, value]) => \`<tr><th align="left" style="padding:8px;border-bottom:1px solid #e5e7eb">\${escapeHtml(key.replaceAll("_", " "))}</th><td style="padding:8px;border-bottom:1px solid #e5e7eb">\${escapeHtml(String(value || "—"))}</td></tr>\`)
         .join("");
-      const mailResponse = await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: { Authorization: \`Bearer \${resendKey}\`, "Content-Type": "application/json" },
-        body: JSON.stringify({
-          from,
-          to: [notifyTo],
-          reply_to: inquiry.email,
-          subject: \`New NUSA DHIPA partnership inquiry — \${inquiry.organization}\`,
-          html: \`<div style="font-family:Arial,sans-serif;color:#17351f"><h2>New Partnership Inquiry</h2><p>Received from agritech.nusadhipa.shop. Record: \${escapeHtml(String(recordId || "saved"))}</p><table style="border-collapse:collapse;width:100%">\${rows}</table><p>Review and follow up with the contact directly.</p></div>\`,
-        }),
-        cache: "no-store",
-      });
-      emailSent = mailResponse.ok;
-      if (!mailResponse.ok) console.error("Partnership email notification failed:", (await mailResponse.text()).slice(0, 500));
+      try {
+        const mailResponse = await fetch("https://api.resend.com/emails", {
+          method: "POST",
+          headers: { Authorization: \`Bearer \${resendKey}\`, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            from,
+            to: [notifyTo],
+            reply_to: inquiry.email,
+            subject: \`New NUSA DHIPA partnership inquiry — \${inquiry.organization}\`,
+            html: \`<div style="font-family:Arial,sans-serif;color:#17351f"><h2>New Partnership Inquiry</h2><p>Received from agritech.nusadhipa.shop. Record: \${escapeHtml(String(recordId || "saved"))}</p><table style="border-collapse:collapse;width:100%">\${rows}</table><p>Review and follow up with the contact directly.</p></div>\`,
+          }),
+          cache: "no-store",
+        });
+        emailSent = mailResponse.ok;
+        if (!mailResponse.ok) console.error("Partnership email notification failed:", (await mailResponse.text()).slice(0, 500));
+      } catch (mailError) {
+        console.error("Partnership email notification request failed:", mailError);
+      }
     } else {
       console.warn("Partnership email notification is not configured; inquiry was stored.");
     }
