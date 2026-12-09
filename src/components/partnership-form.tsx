@@ -237,8 +237,8 @@ export function PartnershipForm({ locale }: { locale: Locale }) {
             </select>
           </label>
           <label className={labelClass}>{text.preference}
-            <select className={inputClass} value={values.contactPreference} onChange={(e) => update("contactPreference", ["Email","WhatsApp","Phone","Online meeting"][text.preferences.indexOf(e.target.value)] ?? e.target.value)}>
-              {text.preferences.map((item) => <option key={item} value={item}>{item}</option>)}
+            <select className={inputClass} value={values.contactPreference} onChange={(e) => update("contactPreference", e.target.value)}>
+              {text.preferences.map((item, index) => <option key={item} value={["Email", "WhatsApp", "Phone", "Online meeting"][index]}>{item}</option>)}
             </select>
           </label>
           <label className={labelClass + " partnership-full"}>{text.message} *
