@@ -1,0 +1,141 @@
+{
+  "disclaimer": "Portfolio projects are presented according to their documented development status. Features, integrations, and operational readiness may vary by project. Repository inclusion does not imply institutional endorsement, certification, or third-party deployment.",
+  "researchNote": "Applied research • Prototyping • Product development",
+  "heroTitle": "Transforming Agriculture & Livestock Through",
+  "researchItems": [
+    "Applied AI Research",
+    "Agritech Product Development",
+    "Smart Farming Experiments",
+    "AI & IoT Prototyping",
+    "Agricultural Technology Innovation"
+  ],
+  "researchAccent": "Engineering Innovation.",
+  "intro1": "TECHNOLOGY FOR THE NEXT GENERATION OF AGRICULTURE.",
+  "nav": [
+    "Home",
+    "Solutions",
+    "Products & Platforms",
+    "Technology Portfolio",
+    "Research & Innovation",
+    "About Us",
+    "Contact Us"
+  ],
+  "intelligenceTitle": "Agri-Livestock Intelligence",
+  "contactDesc": "Have a technology challenge or an idea to explore? Let's start a conversation.",
+  "projectItems": [
+    [
+      "AGRICULTURE ECOSYSTEM",
+      "Agriculture Super App Ecosystem",
+      "A digital agriculture ecosystem initiative connecting agricultural services, marketplace, smart farming, education, and data intelligence.",
+      "Active Development"
+    ],
+    [
+      "AGRICULTURE MARKET INTELLIGENCE",
+      "AI-Powered Agriculture Marketplace",
+      "A marketplace and agricultural auction platform designed to connect farmers, fishers, buyers, and trading participants.",
+      "Platform Development"
+    ],
+    [
+      "LIVESTOCK INTELLIGENCE",
+      "Animal Welfare & Livestock Intelligence",
+      "A livestock intelligence platform for animal data management, welfare monitoring, geospatial capabilities, and IoT integration.",
+      "Active Development"
+    ],
+    [
+      "DIGITAL FARMER PLATFORM",
+      "Digital Companion for Livestock Farmers",
+      "A mobile application foundation supporting farm data, livestock populations, health, activities, and operational records.",
+      "Prototype / UI Foundation"
+    ],
+    [
+      "HALAL LIVESTOCK INTELLIGENCE",
+      "Halal Slaughterhouse Intelligence Platform",
+      "A digital platform supporting slaughterhouse operations, halal control points, traceability, audits, and supply chain management.",
+      "Integrated Platform Readiness"
+    ],
+    [
+      "MEAT INDUSTRY INTELLIGENCE",
+      "End-to-End Meat Industry Intelligence",
+      "A meat industry intelligence platform connecting livestock, slaughter operations, processing, quality assurance, cold chain, traceability, and export workflows.",
+      "Product Initiative"
+    ]
+  ],
+  "heroAccent": "Artificial Intelligence.",
+  "contactTeam": "Contact Our Team",
+  "discover": "Discover NUSA DHIPA",
+  "smartAgriculture": "Smart Agriculture",
+  "contactTitle": "Let's Build the Future of",
+  "portfolioDesc": "A selection of digital platforms and applied technology initiatives across agriculture, livestock, artificial intelligence, and connected operations.",
+  "eyebrow": "INTELLIGENCE FOR A SUSTAINABLE FUTURE",
+  "researchTitle": "Exploring Ideas.",
+  "aboutAccent": "Innovation with Impact.",
+  "aboutLabel": "ABOUT NUSA DHIPA",
+  "powered": "POWERED BY AI",
+  "solutionTitle": "Technology Solutions for",
+  "intelligence": "INTELLIGENCE ECOSYSTEM",
+  "portfolioAccent": "Agriculture & Livestock.",
+  "exploreSolution": "Explore solution",
+  "solutionAccent": "Agriculture & Livestock.",
+  "livestock": "Livestock",
+  "intro2": "Artificial Intelligence for Agriculture & Livestock Transformation.",
+  "portfolioLabel": "SELECTED TECHNOLOGY PORTFOLIO",
+  "what": "WHAT WE DO",
+  "github": "Explore GitHub profile",
+  "platformFeatures": [
+    "AI-enabled applications",
+    "Integrated data platforms",
+    "Analytics and decision support",
+    "AI & IoT integration"
+  ],
+  "aiIot": "AI & IoT Technology",
+  "platformTitle": "Building the Digital Foundation of",
+  "heroCaption": "AI AGRICULTURE & LIVESTOCK TECHNOLOGY",
+  "aboutTitle": "Technology with Purpose.",
+  "contactLabel": "LET'S CONNECT",
+  "platformDesc": "NUSA DHIPA develops digital products and technology platforms designed to support agricultural and livestock transformation, from intelligent applications to integrated enterprise systems.",
+  "researchLabel": "RESEARCH & INNOVATION",
+  "aboutDesc": "NUSA DHIPA is an AI Agriculture & Livestock Technology venture focused on developing intelligent digital solutions for the transformation of agriculture and livestock ecosystems.",
+  "platformLabel": "PRODUCTS & PLATFORMS",
+  "solutionIntro": "An integrated technology approach combining artificial intelligence, connected devices, and actionable data.",
+  "connect": "Connect with Our Team",
+  "solutionItems": [
+    [
+      "AI Agriculture Intelligence",
+      "Artificial intelligence for land monitoring, crop analysis, yield prediction, and agricultural decision-making."
+    ],
+    [
+      "AI Livestock Intelligence",
+      "Smart technologies for livestock population, health, productivity, and farm management monitoring."
+    ],
+    [
+      "Smart Farming & IoT",
+      "Integration of sensors, smart devices, automation, and monitoring systems for agriculture and livestock ecosystems."
+    ],
+    [
+      "Data Analytics & Intelligence",
+      "Transforming agricultural data into insights through GIS, predictive analytics, and decision-support systems."
+    ],
+    [
+      "Digital Platforms & Integration",
+      "Development of applications, digital platforms, enterprise systems, and AI integration for agriculture and livestock."
+    ],
+    [
+      "Supply Chain & Traceability Intelligence",
+      "Digital solutions connecting agricultural and livestock supply chains through product tracking, distribution, logistics, and process transparency."
+    ]
+  ],
+  "footer": "A technology venture by PT DIGI MEDIA KOMUNIKA.",
+  "platformAccent": "Modern Agribusiness.",
+  "explore": "Explore Solutions",
+  "analytics": "Analytics",
+  "connectedFarm": "Connected farm ecosystem",
+  "agriculture": "Agriculture",
+  "heroDesc": "Integrating AI, data intelligence, and smart technologies to advance modern agriculture and livestock ecosystems.",
+  "researchDesc": "Our applied research and development focus on exploring, experimenting, and engineering technology for agriculture and livestock challenges.",
+  "attribution": "A TECHNOLOGY VENTURE BY",
+  "country": "Indonesia",
+  "contactAccent": "Agriculture & Livestock.",
+  "intelligenceDesc": "Connecting data, technology & decisions.",
+  "portfolioTitle": "Engineering Intelligence for",
+  "cultivation": "Data-driven cultivation"
+}

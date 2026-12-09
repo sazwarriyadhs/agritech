@@ -1,0 +1,141 @@
+{
+  "disclaimer": "Les projets sont présentés selon leur état de développement documenté. Les fonctionnalités, intégrations et niveaux de préparation opérationnelle peuvent varier. La présence d'un dépôt ne signifie pas une approbation institutionnelle, une certification ou un déploiement par un tiers.",
+  "researchNote": "Recherche appliquée • Prototypage • Développement de produits",
+  "heroTitle": "Transformer l'agriculture et l'élevage grâce à",
+  "researchItems": [
+    "Recherche en IA appliquée",
+    "Développement de produits Agritech",
+    "Expériences d'agriculture intelligente",
+    "Prototypage IA et IoT",
+    "Innovation technologique agricole"
+  ],
+  "researchAccent": "Concevoir l'innovation.",
+  "intro1": "LA TECHNOLOGIE POUR LA NOUVELLE GÉNÉRATION AGRICOLE.",
+  "nav": [
+    "Accueil",
+    "Solutions",
+    "Produits et plateformes",
+    "Portfolio technologique",
+    "Recherche et innovation",
+    "À propos",
+    "Contact"
+  ],
+  "intelligenceTitle": "Intelligence agro-élevage",
+  "contactDesc": "Vous avez un défi technologique ou une idée à explorer ? Commençons une conversation.",
+  "projectItems": [
+    [
+      "ÉCOSYSTÈME AGRICOLE",
+      "Écosystème Super App Agricole",
+      "Initiative d'écosystème numérique reliant services agricoles, marketplace, agriculture intelligente, éducation et intelligence des données.",
+      "Développement actif"
+    ],
+    [
+      "INTELLIGENCE DU MARCHÉ AGRICOLE",
+      "Marketplace agricole propulsée par l'IA",
+      "Plateforme de marché et d'enchères agricoles conçue pour connecter agriculteurs, pêcheurs, acheteurs et commerçants.",
+      "Développement de plateforme"
+    ],
+    [
+      "INTELLIGENCE DE L'ÉLEVAGE",
+      "Bien-être animal et intelligence de l'élevage",
+      "Plateforme de gestion des données animales, de suivi du bien-être, de géospatial et d'intégration IoT.",
+      "Développement actif"
+    ],
+    [
+      "PLATEFORME NUMÉRIQUE AGRICOLE",
+      "Assistant numérique pour éleveurs",
+      "Base d'application mobile pour gérer les données d'exploitation, les populations animales, la santé et les opérations.",
+      "Prototype / Fondation UI"
+    ],
+    [
+      "INTELLIGENCE DE L'ÉLEVAGE HALAL",
+      "Plateforme intelligente d'abattoir halal",
+      "Plateforme numérique soutenant les opérations d'abattage, les contrôles halal, la traçabilité, les audits et la chaîne d'approvisionnement.",
+      "Préparation de plateforme intégrée"
+    ],
+    [
+      "INTELLIGENCE DE L'INDUSTRIE DE LA VIANDE",
+      "Intelligence intégrée de l'industrie de la viande",
+      "Plateforme reliant élevage, abattage, transformation, assurance qualité, chaîne du froid, traçabilité et exportation.",
+      "Initiative produit"
+    ]
+  ],
+  "heroAccent": "l'intelligence artificielle.",
+  "contactTeam": "Contacter notre équipe",
+  "discover": "Découvrir NUSA DHIPA",
+  "smartAgriculture": "Agriculture intelligente",
+  "contactTitle": "Construisons l'avenir de",
+  "portfolioDesc": "Une sélection de plateformes numériques et d'initiatives technologiques appliquées à l'agriculture, à l'élevage, à l'intelligence artificielle et aux opérations connectées.",
+  "eyebrow": "L'INTELLIGENCE POUR UN AVENIR DURABLE",
+  "researchTitle": "Explorer les idées.",
+  "aboutAccent": "L'innovation avec un impact.",
+  "aboutLabel": "À PROPOS DE NUSA DHIPA",
+  "powered": "PROPULSÉ PAR L'IA",
+  "solutionTitle": "Solutions technologiques pour",
+  "intelligence": "ÉCOSYSTÈME D'INTELLIGENCE",
+  "portfolioAccent": "l'agriculture et l'élevage.",
+  "exploreSolution": "Découvrir la solution",
+  "solutionAccent": "l'agriculture et l'élevage.",
+  "livestock": "Élevage",
+  "intro2": "L'intelligence artificielle au service de la transformation agricole et de l'élevage.",
+  "portfolioLabel": "PORTFOLIO TECHNOLOGIQUE SÉLECTIONNÉ",
+  "what": "NOS ACTIVITÉS",
+  "github": "Explorer le profil GitHub",
+  "platformFeatures": [
+    "Applications basées sur l'IA",
+    "Plateformes de données intégrées",
+    "Analytique et aide à la décision",
+    "Intégration IA et IoT"
+  ],
+  "aiIot": "Technologies IA et IoT",
+  "platformTitle": "Construire les fondations numériques de",
+  "heroCaption": "TECHNOLOGIES AGRICOLES ET D'ÉLEVAGE PAR IA",
+  "aboutTitle": "La technologie avec un objectif.",
+  "contactLabel": "RESTONS EN CONTACT",
+  "platformDesc": "NUSA DHIPA développe des produits numériques et des plateformes technologiques pour accompagner la transformation agricole et de l'élevage, des applications intelligentes aux systèmes d'entreprise intégrés.",
+  "researchLabel": "RECHERCHE ET INNOVATION",
+  "aboutDesc": "NUSA DHIPA est une entreprise technologique spécialisée dans l'IA agricole et l'élevage, qui développe des solutions numériques intelligentes pour transformer ces écosystèmes.",
+  "platformLabel": "PRODUITS ET PLATEFORMES",
+  "solutionIntro": "Une approche technologique intégrée combinant intelligence artificielle, appareils connectés et données exploitables.",
+  "connect": "Contacter notre équipe",
+  "solutionItems": [
+    [
+      "Intelligence agricole par IA",
+      "Intelligence artificielle pour la surveillance des terres, l'analyse des cultures, la prévision des rendements et les décisions agricoles."
+    ],
+    [
+      "Intelligence de l'élevage par IA",
+      "Technologies intelligentes pour surveiller les populations animales, la santé, la productivité et la gestion des exploitations."
+    ],
+    [
+      "Agriculture intelligente et IoT",
+      "Intégration de capteurs, appareils intelligents, automatisation et systèmes de surveillance."
+    ],
+    [
+      "Analyse et intelligence des données",
+      "Transformer les données agricoles en informations grâce au SIG, à l'analyse prédictive et à l'aide à la décision."
+    ],
+    [
+      "Plateformes numériques et intégration",
+      "Développement d'applications, plateformes numériques, systèmes d'entreprise et intégration de l'IA."
+    ],
+    [
+      "Intelligence de la chaîne d'approvisionnement",
+      "Solutions numériques reliant les chaînes d'approvisionnement grâce au suivi des produits, à la logistique et à la transparence."
+    ]
+  ],
+  "footer": "Une initiative technologique de PT DIGI MEDIA KOMUNIKA.",
+  "platformAccent": "l'agro-industrie moderne.",
+  "explore": "Découvrir les solutions",
+  "analytics": "Analytique",
+  "connectedFarm": "Écosystème agricole connecté",
+  "agriculture": "Agriculture",
+  "heroDesc": "Intégrer l'IA, l'intelligence des données et les technologies intelligentes pour faire progresser les écosystèmes agricoles et d'élevage modernes.",
+  "researchDesc": "Nos activités de recherche appliquée et de développement visent à explorer, expérimenter et concevoir des technologies pour les défis agricoles et d'élevage.",
+  "attribution": "UNE INITIATIVE TECHNOLOGIQUE DE",
+  "country": "Indonésie",
+  "contactAccent": "l'agriculture et de l'élevage.",
+  "intelligenceDesc": "Connecter les données, la technologie et les décisions.",
+  "portfolioTitle": "Concevoir l'intelligence pour",
+  "cultivation": "Culture pilotée par les données"
+}

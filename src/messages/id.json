@@ -1,0 +1,141 @@
+{
+  "disclaimer": "Proyek portofolio ditampilkan berdasarkan status pengembangan yang terdokumentasi. Fitur, integrasi, dan kesiapan operasional dapat berbeda pada setiap proyek. Pencantuman repositori tidak menyiratkan dukungan institusi, sertifikasi, atau implementasi pihak ketiga.",
+  "researchNote": "Riset terapan • Prototyping • Pengembangan produk",
+  "heroTitle": "Mentransformasi Pertanian dan Peternakan Melalui",
+  "researchItems": [
+    "Riset AI Terapan",
+    "Pengembangan Produk Agritech",
+    "Eksperimen Smart Farming",
+    "Prototyping AI & IoT",
+    "Inovasi Teknologi Pertanian"
+  ],
+  "researchAccent": "Merekayasa Inovasi.",
+  "intro1": "TEKNOLOGI UNTUK GENERASI PERTANIAN BERIKUTNYA.",
+  "nav": [
+    "Beranda",
+    "Solusi",
+    "Produk & Platform",
+    "Portofolio Teknologi",
+    "Riset & Inovasi",
+    "Tentang Kami",
+    "Hubungi Kami"
+  ],
+  "intelligenceTitle": "Intelijen Agri-Peternakan",
+  "contactDesc": "Memiliki tantangan teknologi atau gagasan untuk dikembangkan? Mari mulai percakapan.",
+  "projectItems": [
+    [
+      "EKOSISTEM PERTANIAN",
+      "Ekosistem Super App Pertanian",
+      "Inisiatif platform ekosistem pertanian digital yang menghubungkan layanan pertanian, marketplace, smart farming, edukasi, dan intelijen data.",
+      "Pengembangan Aktif"
+    ],
+    [
+      "INTELIJEN PASAR PERTANIAN",
+      "Marketplace Pertanian Berbasis AI",
+      "Platform marketplace dan lelang hasil pertanian yang dirancang untuk menghubungkan petani, nelayan, pembeli, dan pelaku perdagangan.",
+      "Pengembangan Platform"
+    ],
+    [
+      "INTELIJEN PETERNAKAN",
+      "Intelijen Kesejahteraan Hewan & Peternakan",
+      "Platform kecerdasan peternakan untuk pengelolaan data ternak, pemantauan kesejahteraan hewan, geospasial, serta integrasi IoT.",
+      "Pengembangan Aktif"
+    ],
+    [
+      "PLATFORM PETERNak DIGITAL",
+      "Pendamping Digital untuk Peternak",
+      "Fondasi aplikasi mobile untuk membantu peternak mengelola data peternakan, populasi ternak, kesehatan, aktivitas, dan pencatatan operasional.",
+      "Prototipe / Fondasi UI"
+    ],
+    [
+      "INTELIJEN PETERNAKAN HALAL",
+      "Platform Intelijen Rumah Potong Halal",
+      "Platform digital untuk mendukung proses operasional rumah potong hewan, pengawasan titik kendali halal, traceability, audit, dan rantai pasok.",
+      "Kesiapan Platform Terintegrasi"
+    ],
+    [
+      "INTELIJEN INDUSTRI DAGING",
+      "Intelijen Industri Daging End-to-End",
+      "Platform intelijen industri daging yang menghubungkan peternakan, penyembelihan, pengolahan, jaminan mutu, rantai dingin, traceability, dan ekspor.",
+      "Inisiatif Produk"
+    ]
+  ],
+  "heroAccent": "Kecerdasan Buatan.",
+  "contactTeam": "Hubungi Tim Kami",
+  "discover": "Kenali NUSA DHIPA",
+  "smartAgriculture": "Pertanian Cerdas",
+  "contactTitle": "Mari Bangun Masa Depan",
+  "portfolioDesc": "Pilihan platform digital dan inisiatif teknologi terapan di bidang pertanian, peternakan, kecerdasan buatan, dan operasi terhubung.",
+  "eyebrow": "INTELIJEN UNTUK MASA DEPAN BERKELANJUTAN",
+  "researchTitle": "Menjelajahi Gagasan.",
+  "aboutAccent": "Inovasi dengan Dampak.",
+  "aboutLabel": "TENTANG NUSA DHIPA",
+  "powered": "DIDUKUNG AI",
+  "solutionTitle": "Solusi Teknologi untuk",
+  "intelligence": "EKOSISTEM INTELIJEN",
+  "portfolioAccent": "Pertanian & Peternakan.",
+  "exploreSolution": "Jelajahi solusi",
+  "solutionAccent": "Pertanian & Peternakan.",
+  "livestock": "Peternakan",
+  "intro2": "Kecerdasan Buatan untuk Transformasi Pertanian dan Peternakan.",
+  "portfolioLabel": "PORTOFOLIO TEKNOLOGI PILIHAN",
+  "what": "APA YANG KAMI LAKUKAN",
+  "github": "Jelajahi profil GitHub",
+  "platformFeatures": [
+    "Aplikasi berbasis AI",
+    "Platform data terintegrasi",
+    "Analitik dan dukungan keputusan",
+    "Integrasi AI & IoT"
+  ],
+  "aiIot": "Teknologi AI & IoT",
+  "platformTitle": "Membangun Fondasi Digital untuk",
+  "heroCaption": "TEKNOLOGI AI PERTANIAN & PETERNAKAN",
+  "aboutTitle": "Teknologi dengan Tujuan.",
+  "contactLabel": "MARI TERHUBUNG",
+  "platformDesc": "NUSA DHIPA mengembangkan produk digital dan platform teknologi untuk mendukung transformasi pertanian dan peternakan, dari aplikasi cerdas hingga sistem enterprise terintegrasi.",
+  "researchLabel": "RISET & INOVASI",
+  "aboutDesc": "NUSA DHIPA adalah venture teknologi AI pertanian dan peternakan yang berfokus mengembangkan solusi digital cerdas untuk transformasi ekosistem pertanian dan peternakan.",
+  "platformLabel": "PRODUK & PLATFORM",
+  "solutionIntro": "Pendekatan teknologi terpadu yang menggabungkan kecerdasan buatan, perangkat terhubung, dan data yang dapat ditindaklanjuti.",
+  "connect": "Terhubung dengan Tim Kami",
+  "solutionItems": [
+    [
+      "Intelijen Pertanian AI",
+      "Kecerdasan buatan untuk pemantauan lahan, analisis tanaman, prediksi hasil panen, dan pengambilan keputusan pertanian."
+    ],
+    [
+      "Intelijen Peternakan AI",
+      "Teknologi cerdas untuk pemantauan populasi ternak, kesehatan, produktivitas, dan manajemen peternakan."
+    ],
+    [
+      "Smart Farming & IoT",
+      "Integrasi sensor, perangkat pintar, otomasi, dan sistem monitoring untuk ekosistem pertanian dan peternakan."
+    ],
+    [
+      "Analitik & Intelijen Data",
+      "Mengubah data agrikultur menjadi insight melalui GIS, analitik prediktif, dan sistem pendukung keputusan."
+    ],
+    [
+      "Platform Digital & Integrasi",
+      "Pengembangan aplikasi, platform digital, sistem enterprise, dan integrasi AI untuk sektor pertanian dan peternakan."
+    ],
+    [
+      "Intelijen Rantai Pasok & Ketertelusuran",
+      "Solusi digital untuk mengintegrasikan rantai pasok melalui pelacakan produk, distribusi, logistik, dan transparansi proses."
+    ]
+  ],
+  "footer": "Venture teknologi oleh PT DIGI MEDIA KOMUNIKA.",
+  "platformAccent": "Agribisnis Modern.",
+  "explore": "Jelajahi Solusi",
+  "analytics": "Analitik",
+  "connectedFarm": "Ekosistem peternakan terhubung",
+  "agriculture": "Pertanian",
+  "heroDesc": "Mengintegrasikan AI, intelijen data, dan teknologi cerdas untuk memajukan ekosistem pertanian dan peternakan modern.",
+  "researchDesc": "Fokus riset terapan dan pengembangan kami adalah mengeksplorasi, bereksperimen, dan merekayasa teknologi untuk tantangan pertanian dan peternakan.",
+  "attribution": "VENTURE TEKNOLOGI OLEH",
+  "country": "Indonesia",
+  "contactAccent": "Pertanian & Peternakan.",
+  "intelligenceDesc": "Menghubungkan data, teknologi, dan keputusan.",
+  "portfolioTitle": "Merekayasa Intelijen untuk",
+  "cultivation": "Budidaya berbasis data"
+}
