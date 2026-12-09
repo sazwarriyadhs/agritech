@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, Play, Youtube } from "lucide-react";
 import { getLatestYouTubeVideos } from "@/lib/youtube";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "Media Center | NUSA DHIPA AgriTech",
   description:
