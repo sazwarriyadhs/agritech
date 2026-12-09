@@ -13,9 +13,16 @@ export async function POST(request: NextRequest) {
     }
   } catch { return NextResponse.json({ error: "Invalid origin." }, { status: 403 }); }
 
+  const raw = await request.text();
+  if (raw.length > 1200) return NextResponse.json({ error: "Request too large." }, { status: 413 });
   let body: { password?: unknown };
-  try { body = await request.json(); }
-  catch { return NextResponse.json({ error: "Invalid request." }, { status: 400 }); }
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+      return NextResponse.json({ error: "Invalid request." }, { status: 400 });
+    }
+    body = parsed as { password?: unknown };
+  } catch { return NextResponse.json({ error: "Invalid request." }, { status: 400 }); }
 
   const supabaseUrl = process.env.SUPABASE_URL;
   const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -26,14 +33,18 @@ export async function POST(request: NextRequest) {
   const forwarded = request.headers.get("x-vercel-forwarded-for") || request.headers.get("x-forwarded-for") || "";
   const ip = forwarded.split(",")[0]?.trim() || "unknown";
   const ipHash = createHmac("sha256", rateSecret).update("admin:" + ip).digest("hex");
-  const rateResponse = await fetch(`${supabaseUrl}/rest/v1/rpc/check_partnership_rate_limit`, {
-    method: "POST",
-    headers: { apikey: serviceKey, Authorization: `Bearer ${serviceKey}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ p_ip_hash: ipHash }),
-    cache: "no-store",
-  });
-  if (!rateResponse.ok) return NextResponse.json({ error: "Authentication temporarily unavailable." }, { status: 503 });
-  if (await rateResponse.json() !== true) return NextResponse.json({ error: "Too many login attempts. Try again later." }, { status: 429 });
+  try {
+    const rateResponse = await fetch(`${supabaseUrl}/rest/v1/rpc/check_partnership_rate_limit`, {
+      method: "POST",
+      headers: { apikey: serviceKey, Authorization: `Bearer ${serviceKey}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ p_ip_hash: ipHash }),
+      cache: "no-store",
+    });
+    if (!rateResponse.ok) return NextResponse.json({ error: "Authentication temporarily unavailable." }, { status: 503 });
+    if (await rateResponse.json() !== true) return NextResponse.json({ error: "Too many login attempts. Try again later." }, { status: 429 });
+  } catch {
+    return NextResponse.json({ error: "Authentication temporarily unavailable." }, { status: 503 });
+  }
 
   const expected = process.env.PARTNERSHIP_ADMIN_PASSWORD;
   if (!expected || typeof body.password !== "string" || body.password.length > 512) {
